@@ -1,6 +1,6 @@
-# Obsidian LifeOS workbooks
+# Obsidian LifeOS workbooks and guides
 
-> Fictional Markdown examples with exercises and answer keys. The English and Chinese collections cover different situations.
+> Template diagnostics and fictional Markdown examples with exercises and answer keys. The English and Chinese collections cover different situations.
 
 - [Open-source example vault](https://github.com/quanru/obsidian-example-lifeos)
 - [Seven hands-on Obsidian LifeOS exercises](https://quanru.github.io/lifeos/)
