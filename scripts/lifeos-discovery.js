@@ -1,9 +1,21 @@
 // Only the public workbooks and guides linked from the two LifeOS indexes.
 const origin = 'https://quanru.github.io';
+const postRoutes = new Map([
+  [
+    "_posts/Obsidian-追踪项目标签.md",
+    "2026/12/30/Obsidian-PARA-tag-trace/"
+  ],
+  [
+    "_posts/Obsidian-复盘模板对照.md",
+    "2026/12/30/Obsidian-LifeOS-review-blocks/"
+  ],
+  [
+    "_posts/Obsidian-日记模板升级.md",
+    "2026/12/30/Obsidian-LifeOS-template-update/"
+  ]
+]);
 const paths = new Set([
-  "2026/12/30/Obsidian-PARA-tag-trace/",
-  "2026/12/30/Obsidian-LifeOS-review-blocks/",
-  "2026/12/30/Obsidian-LifeOS-template-update/",
+  ...postRoutes.values(),
   "lifeos/",
   "lifeos/three-projects/",
   "lifeos/shared-calendar/",
@@ -32,7 +44,7 @@ hexo.extend.filter.register('after_render:html', function workbookLinks(html) {
 hexo.extend.generator.register('lifeos-discovery', function workbookIndex(locals) {
   const pages = new Map();
   const collect = page => {
-    const path = page.path.replace(/index\.html$/, '');
+    const path = postRoutes.get(page.source) || page.path.replace(/^\/+|index\.html$/g, '');
     if (paths.has(path)) pages.set(path, page.title);
   };
   locals.pages.forEach(collect);
