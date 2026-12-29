@@ -66,3 +66,5 @@ description: 在三篇 Markdown 笔记上用 touch 做一个对照实验，看�
 这个实验测的是本地文件查询。上面的问题留给读者自己跑，换个模型也可以用同样的两步验收。
 
 [Obsidian LifeOS 开源示例库](https://github.com/quanru/obsidian-example-lifeos) · [LifeOS Skill](https://github.com/quanru/lifeos-skill)
+
+想再试一次？在[求职记录练习](/zh/lifeos/job-follow-up/)里，判断哪些进展能写进本周小结。另有[六份可复制的 Markdown 模板](/zh/lifeos/)。
