@@ -64,3 +64,5 @@ Move the invoice's modification time back and forth. There should still be exact
 The file queries above are the measured part of this experiment. The prompt is a test you can run against your own assistant.
 
 [Open-source Obsidian LifeOS starter vault](https://github.com/quanru/obsidian-example-lifeos) · [LifeOS Skill](https://github.com/quanru/lifeos-skill)
+
+For a related test, [follow one decision across three projects](/lifeos/three-projects/) or [choose another Obsidian LifeOS exercise](/lifeos/).
