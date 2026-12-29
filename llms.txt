@@ -1,0 +1,20 @@
+# Obsidian LifeOS workbooks
+
+> Fictional Markdown examples with exercises and answer keys. The English and Chinese collections cover different situations.
+
+- [Open-source example vault](https://github.com/quanru/obsidian-example-lifeos)
+- [Seven hands-on Obsidian LifeOS exercises](https://quanru.github.io/lifeos/)
+- [How to track three projects in one Obsidian daily note](https://quanru.github.io/lifeos/three-projects/)
+- [A single Obsidian plan for work and home commitments](https://quanru.github.io/lifeos/shared-calendar/)
+- [Turn a quarterly goal into a weekly plan and a daily task](https://quanru.github.io/lifeos/quarter-to-day/)
+- [Process an Obsidian inbox without turning every idea into a task](https://quanru.github.io/lifeos/inbox-triage/)
+- [Archive a finished project without losing a recurring responsibility](https://quanru.github.io/lifeos/archive-a-project/)
+- [Trace a draft claim back to its original research notes](https://quanru.github.io/lifeos/source-trail/)
+- [Rehearse a Notion to Obsidian migration with a tiny Markdown export](https://quanru.github.io/lifeos/markdown-migration/)
+- [Obsidian LifeOS 中文场景模板与练习](https://quanru.github.io/zh/lifeos/)
+- [Obsidian 求职记录模板，面试过后哪天该跟进？](https://quanru.github.io/zh/lifeos/job-follow-up/)
+- [Obsidian 错题本怎么记，才能判断自己真的会了？](https://quanru.github.io/zh/lifeos/mistake-log/)
+- [Obsidian 文献综述模板，两篇文章结论相反怎么办？](https://quanru.github.io/zh/lifeos/evidence-matrix/)
+- [Obsidian 旅行计划模板，临时下雨时怎么换行程？](https://quanru.github.io/zh/lifeos/rain-plan/)
+- [Obsidian 家庭口述史模板，怎样保留两个人不同的回忆？](https://quanru.github.io/zh/lifeos/oral-history/)
+- [Obsidian 自由职业项目模板，客户说顺便加一版怎么办？](https://quanru.github.io/zh/lifeos/scope-change/)
