@@ -29,3 +29,9 @@ description: 六份可以直接复制的 Markdown 笔记，附虚构案例和自
 打开「空白模板」，复制需要的那一篇，另起一个具体的文件名。比如把「求职进度」复制成「A17 编辑 · 初面」。先写一条真实记录，再决定要不要调整目录。
 
 [Obsidian LifeOS 开源示例库](https://github.com/quanru/obsidian-example-lifeos) · [从文件修改时间核对周报](https://quanru.github.io/2026/12/29/Obsidian-%E5%91%A8%E6%8A%A5%E4%B8%AD%E7%9A%84%E4%B8%89%E4%B8%AA%E6%97%B6%E9%97%B4/)
+
+## 整理已有笔记
+
+- [Obsidian 新建 PARA 时总看到旧标签，去哪里找？](/2026/12/30/Obsidian-PARA-tag-trace/)
+- [Obsidian 周报有日常记录，为什么没有项目列表？](/2026/12/30/Obsidian-LifeOS-review-blocks/)
+- [更新 Obsidian LifeOS，怎样保住自己改过的日记模板？](/2026/12/30/Obsidian-LifeOS-template-update/)

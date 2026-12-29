@@ -1,6 +1,9 @@
-// Only the public workbooks linked from the two LifeOS indexes.
+// Only the public workbooks and guides linked from the two LifeOS indexes.
 const origin = 'https://quanru.github.io';
 const paths = new Set([
+  "2026/12/30/Obsidian-PARA-tag-trace/",
+  "2026/12/30/Obsidian-LifeOS-review-blocks/",
+  "2026/12/30/Obsidian-LifeOS-template-update/",
   "lifeos/",
   "lifeos/three-projects/",
   "lifeos/shared-calendar/",
@@ -28,10 +31,12 @@ hexo.extend.filter.register('after_render:html', function workbookLinks(html) {
 
 hexo.extend.generator.register('lifeos-discovery', function workbookIndex(locals) {
   const pages = new Map();
-  locals.pages.forEach(page => {
+  const collect = page => {
     const path = page.path.replace(/index\.html$/, '');
     if (paths.has(path)) pages.set(path, page.title);
-  });
+  };
+  locals.pages.forEach(collect);
+  locals.posts.forEach(collect);
   const visible = [...paths].filter(path => pages.has(path));
   if (!visible.length) return [];
   const urls = visible.map(path => '  <url><loc>' + origin + '/' + path + '</loc></url>');
@@ -44,9 +49,9 @@ hexo.extend.generator.register('lifeos-discovery', function workbookIndex(locals
     ].join('\n') },
     { path: 'robots.txt', data: 'Sitemap: ' + origin + '/lifeos-sitemap.xml\n' },
     { path: 'llms.txt', data: [
-      '# Obsidian LifeOS workbooks',
+      '# Obsidian LifeOS workbooks and guides',
       '',
-      '> Fictional Markdown examples with exercises and answer keys. The English and Chinese collections cover different situations.',
+      '> Template diagnostics and fictional Markdown examples with exercises and answer keys. The English and Chinese collections cover different situations.',
       '',
       '- [Open-source example vault](https://github.com/quanru/obsidian-example-lifeos)',
       ...links, ''
