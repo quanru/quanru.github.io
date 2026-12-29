@@ -1,6 +1,6 @@
 ---
-title: Seven hands-on Obsidian LifeOS exercises
-description: Try seven small Markdown vaults for project tracking, weekly planning, capture, archiving, research and migration.
+title: Obsidian LifeOS exercises and planning tools
+description: Download Markdown plans from five calculators or try seven small Markdown vaults for project tracking, weekly planning, capture, archiving, research and migration.
 language: en
 ---
 
@@ -28,3 +28,11 @@ Choose a question and download its sample folder. Each exercise uses fictional M
   Two pages share a title in a practice export.
 
 For the complete setup, [choose a LifeOS starter vault](https://github.com/quanru/obsidian-lifeos/blob/main/docs/choose-a-starter.md). If you prefer Chinese, the [Chinese workbook](/zh/lifeos/) covers six different situations.
+
+## Build a Markdown plan
+
+- [Build a round-robin fixture list in Obsidian](/lifeos/round-robin/)
+- [Plan a time-lapse shoot from the length of the final clip](/lifeos/time-lapse/)
+- [Will a field recording fit on one memory card?](/lifeos/audio-card/)
+- [How many copies of a zine can a small press promise?](/lifeos/print-run/)
+- [Assign two independent reviewers to each draft in Obsidian](/lifeos/pair-review/)

@@ -16,6 +16,17 @@ const postRoutes = new Map([
 ]);
 const paths = new Set([
   ...postRoutes.values(),
+  "zh/lifeos/reading-calendar/",
+  "zh/lifeos/booklet-layout/",
+  "zh/lifeos/metro-departure/",
+  "zh/lifeos/pour-over/",
+  "zh/lifeos/fabric-grid/",
+  "zh/lifeos/piano-practice/",
+  "lifeos/round-robin/",
+  "lifeos/time-lapse/",
+  "lifeos/audio-card/",
+  "lifeos/print-run/",
+  "lifeos/pair-review/",
   "lifeos/",
   "lifeos/three-projects/",
   "lifeos/shared-calendar/",
@@ -63,7 +74,7 @@ hexo.extend.generator.register('lifeos-discovery', function workbookIndex(locals
     { path: 'llms.txt', data: [
       '# Obsidian LifeOS workbooks and guides',
       '',
-      '> Template diagnostics and fictional Markdown examples with exercises and answer keys. The English and Chinese collections cover different situations.',
+      '> Interactive Markdown planners, template diagnostics and fictional examples with exercises and answer keys. The English and Chinese collections cover different situations.',
       '',
       '- [Open-source example vault](https://github.com/quanru/obsidian-example-lifeos)',
       ...links, ''

@@ -1,7 +1,7 @@
 ---
 title: Obsidian LifeOS 中文场景模板与练习
 language: zh-CN
-description: 六份可以直接复制的 Markdown 笔记，附虚构案例和自测题。无需第三方插件。
+description: 六个可导出 Markdown 的互动工具，六份可以直接复制的 Markdown 笔记，附虚构案例和自测题。无需第三方插件。
 ---
 
 先挑一个手头正在做的事。每个练习都可以直接在网页里完成，也可以[下载六份 Markdown 模板与练习](/files/lifeos-workbook.zip)。压缩包里只有普通文本，解压到新文件夹，用 Obsidian 打开即可。
@@ -35,3 +35,12 @@ description: 六份可以直接复制的 Markdown 笔记，附虚构案例和自
 - [Obsidian 新建 PARA 时总看到旧标签，去哪里找？](/2026/12/30/Obsidian-PARA-tag-trace/)
 - [Obsidian 周报有日常记录，为什么没有项目列表？](/2026/12/30/Obsidian-LifeOS-review-blocks/)
 - [更新 Obsidian LifeOS，怎样保住自己改过的日记模板？](/2026/12/30/Obsidian-LifeOS-template-update/)
+
+## 直接生成 Markdown 计划
+
+- [Obsidian 阅读计划怎么排？算出每天读几页，留出机动日](/zh/lifeos/reading-calendar/)
+- [用 Obsidian 做小册子拼版，封面和末页怎样配对？](/zh/lifeos/booklet-layout/)
+- [赶车前几点出门？把倒推时间表放进 Obsidian](/zh/lifeos/metro-departure/)
+- [Obsidian 手冲咖啡记录，换了粉量怎么保持注水比例？](/zh/lifeos/pour-over/)
+- [用 Obsidian 记裁布方案，一块余布能裁几个收纳袋面片？](/zh/lifeos/fabric-grid/)
+- [钢琴练习日志怎么写？用 Obsidian 记录能稳定弹完的速度](/zh/lifeos/piano-practice/)
