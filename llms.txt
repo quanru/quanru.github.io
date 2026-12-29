@@ -3,6 +3,9 @@
 > Template diagnostics and fictional Markdown examples with exercises and answer keys. The English and Chinese collections cover different situations.
 
 - [Open-source example vault](https://github.com/quanru/obsidian-example-lifeos)
+- [Obsidian 新建 PARA 时总看到旧标签，去哪里找？](https://quanru.github.io/2026/12/30/Obsidian-PARA-tag-trace/)
+- [Obsidian 周报有日常记录，为什么没有项目列表？](https://quanru.github.io/2026/12/30/Obsidian-LifeOS-review-blocks/)
+- [更新 Obsidian LifeOS，怎样保住自己改过的日记模板？](https://quanru.github.io/2026/12/30/Obsidian-LifeOS-template-update/)
 - [Seven hands-on Obsidian LifeOS exercises](https://quanru.github.io/lifeos/)
 - [How to track three projects in one Obsidian daily note](https://quanru.github.io/lifeos/three-projects/)
 - [A single Obsidian plan for work and home commitments](https://quanru.github.io/lifeos/shared-calendar/)
