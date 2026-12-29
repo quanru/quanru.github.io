@@ -1,0 +1,10 @@
+.lifeos-plan{margin:1.4rem 0;padding:1.1rem;border-radius:14px;border:1px solid #92afa9;background:#f1f8f5;color:#153c37;line-height:1.55}
+.lifeos-plan .plan-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:.7rem}
+.lifeos-plan label{display:flex;flex-direction:column;justify-content:space-between;font-size:.93rem;font-weight:600}
+.lifeos-plan input,.lifeos-plan textarea{box-sizing:border-box;display:block;width:100%;color:#183b36;background:white;border:1px solid #84a59c;border-radius:7px;padding:.55rem;font:inherit;font-size:16px;margin:.3rem 0}
+.lifeos-plan textarea{font:14px/1.6 ui-monospace,monospace;resize:vertical}
+.lifeos-plan [role=status]{padding:.8rem 0;font-size:1.1rem;font-weight:700}
+.lifeos-plan button{background:#15584e;color:white;border:1px solid #15584e;font:inherit;border-radius:8px;padding:.55rem .9rem;cursor:pointer;margin:.6rem .5rem 0 0}
+.lifeos-plan [data-reset]{background:transparent;color:#15584e}
+.lifeos-plan button:disabled{opacity:.5;cursor:default}
+.lifeos-plan :focus-visible{outline:3px solid #ac560b;outline-offset:2px}

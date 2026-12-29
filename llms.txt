@@ -1,12 +1,23 @@
 # Obsidian LifeOS workbooks and guides
 
-> Template diagnostics and fictional Markdown examples with exercises and answer keys. The English and Chinese collections cover different situations.
+> Interactive Markdown planners, template diagnostics and fictional examples with exercises and answer keys. The English and Chinese collections cover different situations.
 
 - [Open-source example vault](https://github.com/quanru/obsidian-example-lifeos)
 - [Obsidian 新建 PARA 时总看到旧标签，去哪里找？](https://quanru.github.io/2026/12/30/Obsidian-PARA-tag-trace/)
 - [Obsidian 周报有日常记录，为什么没有项目列表？](https://quanru.github.io/2026/12/30/Obsidian-LifeOS-review-blocks/)
 - [更新 Obsidian LifeOS，怎样保住自己改过的日记模板？](https://quanru.github.io/2026/12/30/Obsidian-LifeOS-template-update/)
-- [Seven hands-on Obsidian LifeOS exercises](https://quanru.github.io/lifeos/)
+- [Obsidian 阅读计划怎么排？算出每天读几页，留出机动日](https://quanru.github.io/zh/lifeos/reading-calendar/)
+- [用 Obsidian 做小册子拼版，封面和末页怎样配对？](https://quanru.github.io/zh/lifeos/booklet-layout/)
+- [赶车前几点出门？把倒推时间表放进 Obsidian](https://quanru.github.io/zh/lifeos/metro-departure/)
+- [Obsidian 手冲咖啡记录，换了粉量怎么保持注水比例？](https://quanru.github.io/zh/lifeos/pour-over/)
+- [用 Obsidian 记裁布方案，一块余布能裁几个收纳袋面片？](https://quanru.github.io/zh/lifeos/fabric-grid/)
+- [钢琴练习日志怎么写？用 Obsidian 记录能稳定弹完的速度](https://quanru.github.io/zh/lifeos/piano-practice/)
+- [Build a round-robin fixture list in Obsidian](https://quanru.github.io/lifeos/round-robin/)
+- [Plan a time-lapse shoot from the length of the final clip](https://quanru.github.io/lifeos/time-lapse/)
+- [Will a field recording fit on one memory card?](https://quanru.github.io/lifeos/audio-card/)
+- [How many copies of a zine can a small press promise?](https://quanru.github.io/lifeos/print-run/)
+- [Assign two independent reviewers to each draft in Obsidian](https://quanru.github.io/lifeos/pair-review/)
+- [Obsidian LifeOS exercises and planning tools](https://quanru.github.io/lifeos/)
 - [How to track three projects in one Obsidian daily note](https://quanru.github.io/lifeos/three-projects/)
 - [A single Obsidian plan for work and home commitments](https://quanru.github.io/lifeos/shared-calendar/)
 - [Turn a quarterly goal into a weekly plan and a daily task](https://quanru.github.io/lifeos/quarter-to-day/)
