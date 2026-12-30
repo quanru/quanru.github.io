@@ -6,6 +6,8 @@
 - [Obsidian 新建 PARA 时总看到旧标签，去哪里找？](https://quanru.github.io/2026/12/30/Obsidian-PARA-tag-trace/)
 - [Obsidian 周报有日常记录，为什么没有项目列表？](https://quanru.github.io/2026/12/30/Obsidian-LifeOS-review-blocks/)
 - [更新 Obsidian LifeOS，怎样保住自己改过的日记模板？](https://quanru.github.io/2026/12/30/Obsidian-LifeOS-template-update/)
+- [How to check for duplicate Markdown tasks and unexpected AI edits](https://quanru.github.io/lifeos/aino-markdown-check/)
+- [Markdown 日历改期后，待办重复了吗？用四个例子检查笔记变化](https://quanru.github.io/zh/lifeos/aino-markdown-check/)
 - [Obsidian 阅读计划怎么排？算出每天读几页，留出机动日](https://quanru.github.io/zh/lifeos/reading-calendar/)
 - [用 Obsidian 做小册子拼版，封面和末页怎样配对？](https://quanru.github.io/zh/lifeos/booklet-layout/)
 - [赶车前几点出门？把倒推时间表放进 Obsidian](https://quanru.github.io/zh/lifeos/metro-departure/)
