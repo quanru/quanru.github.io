@@ -6,6 +6,8 @@ language: en
 
 Choose a question and download its sample folder. Each exercise uses fictional Markdown notes, a decision to make and an answer you can check. No account, plugin or AI service is needed to read the files.
 
+- [How to check for duplicate Markdown tasks and unexpected AI edits](/lifeos/aino-markdown-check/)
+
 - [How to track three projects in one Obsidian daily note](/lifeos/three-projects/)  
   Three projects share a daily log.
 

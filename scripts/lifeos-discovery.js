@@ -16,6 +16,8 @@ const postRoutes = new Map([
 ]);
 const paths = new Set([
   ...postRoutes.values(),
+  "lifeos/aino-markdown-check/",
+  "zh/lifeos/aino-markdown-check/",
   "zh/lifeos/reading-calendar/",
   "zh/lifeos/booklet-layout/",
   "zh/lifeos/metro-departure/",

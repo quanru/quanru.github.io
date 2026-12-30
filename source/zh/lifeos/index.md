@@ -6,6 +6,8 @@ description: 六个可导出 Markdown 的互动工具，六份可以直接复制
 
 先挑一个手头正在做的事。每个练习都可以直接在网页里完成，也可以[下载六份 Markdown 模板与练习](/files/lifeos-workbook.zip)。压缩包里只有普通文本，解压到新文件夹，用 Obsidian 打开即可。
 
+- [Markdown 日历改期后，待办重复了吗？用四个例子检查笔记变化](/zh/lifeos/aino-markdown-check/)
+
 - [Obsidian 求职记录模板，面试过后哪天该跟进？](/zh/lifeos/job-follow-up/)  
   周四又收到一封「下周一上午方便吗？」的邮件，没有写岗位。该把哪个职位改成已约面？
 
